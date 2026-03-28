@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b0et3s3br1cdo"
+path="res://.godot/imported/Evening Mood.ogg-d603d81e553cba39f401740a35cccacc.oggvorbisstr"
+
+[deps]
+
+source_file="res://Evening Mood.ogg"
+dest_files=["res://.godot/imported/Evening Mood.ogg-d603d81e553cba39f401740a35cccacc.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

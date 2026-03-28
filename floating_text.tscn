@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://bu2wf247dd2bu"]
+
+[ext_resource type="Script" path="res://floating_text.gd" id="1_h8212"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_1mjfu"]
+font_size = 30
+font_color = Color(0.0431373, 0.776471, 0.188235, 1)
+outline_size = 2
+outline_color = Color(0, 0.133333, 0, 1)
+
+[node name="FloatingText" type="Label"]
+z_index = 10
+offset_left = 22.0
+offset_top = 11.0
+offset_right = 62.0
+offset_bottom = 53.0
+theme_override_colors/font_color = Color(0, 1, 0, 1)
+theme_override_colors/font_shadow_color = Color(0.643137, 0.776471, 0, 1)
+theme_override_font_sizes/font_size = 30
+text = "+1"
+label_settings = SubResource("LabelSettings_1mjfu")
+script = ExtResource("1_h8212")
